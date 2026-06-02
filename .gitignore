@@ -1,0 +1,21 @@
+# 模型权重(115MB,超 GitHub 上限) —— 跑 `python3 train.py` 约 10 分钟自动生成
+demo/model.pt
+*.pt
+*.ckpt
+
+# 论文 PDF 与解析产物(版权 + 体积) —— 见 papers/README 里的 arXiv 链接自行下载
+papers/*.pdf
+papers/*.parsed/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 系统/编辑器
+.DS_Store
+.idea/
+.vscode/
+*.swp
